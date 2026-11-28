@@ -129,6 +129,7 @@ Curating the best open-source alternatives for famous apps.
   - [WordPress.com / Wix](#wordpresscom--wix)
 - [Business](#business)
   - [HireVue](#hirevue)
+  - [HoneyBook](#honeybook)
   - [Hubspot](#hubspot)
   - [Intercom](#intercom)
   - [Pipedrive](#pipedrive)
@@ -627,6 +628,9 @@ Curating the best open-source alternatives for famous apps.
 
 ### [HireVue](https://www.hirevue.com)
 - [Aural](https://github.com/1146345502/aural-oss) - AI interview platform for voice, chat and video interviews.
+
+### [HoneyBook](https://www.honeybook.com)
+- [ScopeForge](https://github.com/VaelNTN/scopeforge) - Scope of Work, quote, invoice, tax ledger & client portal toolkit for freelancers and agencies (MIT source, optional paid offline Pro build).
 
 ### [Hubspot](https://www.hubspot.com)
 - [Customermates](https://github.com/customermates/customermates)
