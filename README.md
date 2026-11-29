@@ -247,6 +247,7 @@ Curating the best open-source alternatives for famous apps.
 - [rembg](https://github.com/danielgatis/rembg)
 
 ### [Topaz Photo AI](https://topazlabs.com)
+- [LocalSR](https://github.com/HerRei/local-upscale) - Also upscales and restores video. Runs offline on macOS, Windows and Linux.
 - [Upscayl](https://github.com/upscayl/upscayl)
 
 ## Video
