@@ -327,7 +327,7 @@ Curating the best open-source alternatives for famous apps.
 - [Navidrome](https://github.com/navidrome/navidrome) - For your own music library.
 
 ### [TuneIn](https://tunein.com)
-- [Open Media Explorer](https://github.com/aivrar/Open-Media-Explorer) - Portable Windows app for internet radio, live TV and podcasts.
+- [Open Media Explorer](https://github.com/aivrar/Open-Media-Explorer) - Portable Windows player for live radio, live TV, podcasts and public archives from 10 open sources, plus your own music, videos and audiobooks.
 
 ### [Twitch](https://twitch.tv)
 - [Owncast](https://github.com/owncast/owncast)
