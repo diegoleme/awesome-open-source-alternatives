@@ -262,6 +262,7 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Descript](https://descript.com)
 - [auto-editor](https://github.com/WyattBlue/auto-editor) - Removes silences automatically.
+- [Cutword](https://github.com/ast3rix-ai/cutword) - Edits video by deleting words from the transcript. Local Whisper transcription, animated captions. Windows only for now.
 
 ### [HeyGen](https://heygen.com) / [D-ID](https://d-id.com)
 - [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) - Needs a GPU.
