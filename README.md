@@ -383,6 +383,7 @@ Curating the best open-source alternatives for famous apps.
 ### [Notion](https://notion.so)
 - [AFFiNE](https://github.com/toeverything/AFFiNE)
 - [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)
+- [Lydie](https://github.com/lydiehq/lydie) - Works on a folder of Markdown files. The optional cloud sync server is closed source.
 - [Outline](https://github.com/outline/outline)
 
 ### [Pocket](https://getpocket.com) / [Instapaper](https://instapaper.com)
