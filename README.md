@@ -508,6 +508,7 @@ Curating the best open-source alternatives for famous apps.
 
 ### [TestRail](https://testrail.com)
 - [Kiwi TCMS](https://github.com/kiwitcms/Kiwi)
+- [Testrium](https://github.com/testrium/testrium) - Self-hosted test case management built with Spring Boot and React, deployed with Docker.
 
 ### [UptimeRobot](https://uptimerobot.com)
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma)
