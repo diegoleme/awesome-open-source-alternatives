@@ -498,6 +498,7 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Resend](https://resend.com)
 - [MailySend](https://github.com/GagnDeep/mailysend)
+- [sendmcp](https://github.com/agentfirsthq/sendmcp) - Resend-compatible API and MCP server on your own Cloudflare account.
 
 ### [Sentry](https://sentry.io)
 - [GlitchTip](https://gitlab.com/glitchtip/glitchtip-backend)
