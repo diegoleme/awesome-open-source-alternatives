@@ -244,6 +244,7 @@ Curating the best open-source alternatives for famous apps.
 - [ComfyUI](https://github.com/Comfy-Org/ComfyUI) - Runs Flux, SDXL and other image models. Needs a GPU.
 
 ### [Remove.bg](https://remove.bg)
+- [Fizzdoc](https://github.com/kingrishabdugar/fizzdoc) - Runs in the browser; files are never uploaded.
 - [rembg](https://github.com/danielgatis/rembg)
 
 ### [Topaz Photo AI](https://topazlabs.com)
@@ -280,6 +281,7 @@ Curating the best open-source alternatives for famous apps.
 ## Documents and Writing
 
 ### [Adobe Acrobat](https://www.adobe.com/acrobat.html)
+- [Fizzdoc](https://github.com/kingrishabdugar/fizzdoc) - Runs in the browser; files are never uploaded.
 - [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF)
 - [PDF Arranger](https://github.com/pdfarranger/pdfarranger)
 - [PdfCraft](https://github.com/storytold/pdfcraft) - Early alpha.
