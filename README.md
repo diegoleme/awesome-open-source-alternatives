@@ -144,6 +144,7 @@ Curating the best open-source alternatives for famous apps.
   - [Paprika](#paprika)
   - [Ring](#ring)
   - [Splitwise](#splitwise)
+  - [TrainingPeaks](#trainingpeaks)
   - [YNAB](#ynab)
 - [Contributing](#contributing)
 
@@ -693,6 +694,9 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Splitwise](https://splitwise.com)
 - [Spliit](https://github.com/spliit-app/spliit)
+
+### [TrainingPeaks](https://www.trainingpeaks.com)
+- [Trainingload.ai](https://github.com/trainingload-ai/trainingloadai) - Self-hosted endurance training load (CTL/ATL/TSB) and AI coaching platform for runners, cyclists, and triathletes (AGPL-3.0, optional hosted cloud).
 
 ### [YNAB](https://ynab.com)
 - [Actual Budget](https://github.com/actualbudget/actual)
