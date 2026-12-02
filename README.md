@@ -34,6 +34,7 @@ Curating the best open-source alternatives for famous apps.
 - [Video](#video)
   - [Adobe After Effects](#adobe-after-effects)
   - [Adobe Premiere Pro](#adobe-premiere-pro)
+  - [Camtasia](#camtasia)
   - [Descript](#descript)
   - [HeyGen / D-ID](#heygen--d-id)
   - [Opus Clip](#opus-clip)
@@ -259,6 +260,9 @@ Curating the best open-source alternatives for famous apps.
 - [FilmCraft](https://github.com/storytold/filmcraft) - Early alpha. Can't open .prproj files.
 - [Kdenlive](https://invent.kde.org/multimedia/kdenlive)
 - [Shotcut](https://github.com/mltframework/shotcut)
+
+### [Camtasia](https://www.techsmith.com/camtasia/)
+- [Cinetake](https://github.com/cinetake/cinetake) - Windows only, early beta.
 
 ### [Descript](https://descript.com)
 - [auto-editor](https://github.com/WyattBlue/auto-editor) - Removes silences automatically.
