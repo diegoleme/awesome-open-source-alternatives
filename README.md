@@ -177,6 +177,7 @@ Curating the best open-source alternatives for famous apps.
 
 ### [ElevenLabs](https://elevenlabs.io)
 - [Applio](https://github.com/IAHispano/Applio) - Voice changer. Needs a GPU.
+- [AudioSmith](https://github.com/hehehai/AudioSmith) - Local Apple Silicon (MLX) app for text-to-speech, voice cloning, audiobooks, dubbing, and transcription.
 - [F5-TTS](https://github.com/SWivid/F5-TTS) - Needs a GPU.
 - [pyVideoTrans](https://github.com/jianchang512/pyvideotrans) - Video dubbing and translation.
 - [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) - Voice changer. Needs a GPU.
