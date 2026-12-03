@@ -168,6 +168,7 @@ Curating the best open-source alternatives for famous apps.
 
 ### [NotebookLM](https://notebooklm.google)
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)
+- [Knovum](https://github.com/madebyzan/knovum) - Local-first workspace where the sources stay in the app and answers cite the page or timestamp.
 - [Open Notebook](https://github.com/lfnovo/open-notebook)
 
 ### [Perplexity](https://perplexity.ai)
