@@ -111,6 +111,7 @@ Curating the best open-source alternatives for famous apps.
   - [Google Analytics](#google-analytics)
   - [Hotjar / Mixpanel](#hotjar--mixpanel)
   - [Segment](#segment)
+  - [TradingView](#tradingview)
 - [Marketing and Sales](#marketing-and-sales)
   - [Apollo.io / Outreach](#apolloio--outreach)
   - [Bitly](#bitly)
@@ -569,6 +570,9 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Segment](https://segment.com)
 - [RudderStack](https://github.com/rudderlabs/rudder-server)
+
+### [TradingView](https://www.tradingview.com)
+- [Kandle](https://github.com/Kernel-Hunter/kandle) - Charts for crypto, stocks and forex in the browser, with indicators, scripts and bar replay. MIT licensed.
 
 ## Marketing and Sales
 
