@@ -454,6 +454,7 @@ Curating the best open-source alternatives for famous apps.
 
 ### [TeamViewer](https://www.teamviewer.com)
 - [Apache Guacamole](https://github.com/apache/guacamole-server)
+- [Glass](https://github.com/Ntarasiuk/glass)
 - [MeshCentral](https://github.com/Ylianst/MeshCentral)
 - [RustDesk](https://github.com/rustdesk/rustdesk)
 
