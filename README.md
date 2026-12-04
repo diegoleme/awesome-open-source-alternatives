@@ -25,6 +25,7 @@ Curating the best open-source alternatives for famous apps.
   - [Adobe InDesign](#adobe-indesign)
   - [Adobe Lightroom](#adobe-lightroom)
   - [Adobe Photoshop](#adobe-photoshop)
+  - [AutoCAD](#autocad)
   - [Canva](#canva)
   - [Figma](#figma)
   - [Meshy](#meshy)
@@ -228,6 +229,9 @@ Curating the best open-source alternatives for famous apps.
 - [Krita](https://invent.kde.org/graphics/krita)
 - [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion) - Generative fill for Krita. Needs a GPU.
 - [PhotoCraft](https://github.com/storytold/photocraft) - Early alpha. Opens and saves PSD files.
+
+### [AutoCAD](https://www.autodesk.com/products/autocad)
+- [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) - Browser-native 2D/3D architectural floor plan CAD with DXF import/export, Blueprint PDF, and STL export.
 
 ### [Canva](https://canva.com)
 - [Penpot](https://github.com/penpot/penpot) - Partial replacement.
