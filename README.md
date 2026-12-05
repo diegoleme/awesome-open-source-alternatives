@@ -620,6 +620,7 @@ Curating the best open-source alternatives for famous apps.
 - [WriteFreely](https://github.com/writefreely/writefreely)
 
 ### [WordPress.com](https://wordpress.com) / [Wix](https://wix.com)
+- [Cachecool](https://github.com/mahyarrezghi/cachecool) - Self-hostable website builder for small-business sites, starting from finished HTML templates.
 - [Ghost](https://github.com/TryGhost/Ghost)
 - [WordPress](https://github.com/WordPress/WordPress)
 
