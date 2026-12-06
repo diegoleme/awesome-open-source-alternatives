@@ -201,6 +201,7 @@ Curating the best open-source alternatives for famous apps.
 - [YuE](https://github.com/multimodal-art-projection/YuE) - Needs a GPU. Quality is well below Suno.
 
 ### [Wispr Flow](https://wisprflow.ai)
+- [DictaZero](https://github.com/nasadunadu/TypeZero) - Native Swift/C++ (macOS) & Rust (Windows) MIT AI voice dictation with 121 ms latency, BYOK cloud polish, and 886 MB offline SenseVoice fallback ([Website](https://dictazero.mykkai.com/en/)).
 - [FreeFlow](https://github.com/zachlatta/freeflow)
 - [OpenWhispr](https://github.com/OpenWhispr/openwhispr)
 - [VoiceInk](https://github.com/Beingpax/VoiceInk)
