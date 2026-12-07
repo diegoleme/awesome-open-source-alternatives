@@ -203,6 +203,7 @@ Curating the best open-source alternatives for famous apps.
 ### [Wispr Flow](https://wisprflow.ai)
 - [FreeFlow](https://github.com/zachlatta/freeflow)
 - [OpenWhispr](https://github.com/OpenWhispr/openwhispr)
+- [Plainsay](https://github.com/conrader/plainsay)
 - [VoiceInk](https://github.com/Beingpax/VoiceInk)
 - [VoiceTypr](https://github.com/ideaplexa/voicetypr)
 - [Yap](https://github.com/FrigadeHQ/yap)
