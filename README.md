@@ -205,6 +205,7 @@ Curating the best open-source alternatives for famous apps.
 - [OpenWhispr](https://github.com/OpenWhispr/openwhispr)
 - [VoiceInk](https://github.com/Beingpax/VoiceInk)
 - [VoiceTypr](https://github.com/ideaplexa/voicetypr)
+- [VoxScribe](https://github.com/ahmedhmam1994/voxscribe-ai-voice-dictation)
 - [Yap](https://github.com/FrigadeHQ/yap)
 
 ## Design and Photo
