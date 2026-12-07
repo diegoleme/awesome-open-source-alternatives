@@ -189,6 +189,7 @@ Curating the best open-source alternatives for famous apps.
 - [Buzz](https://github.com/chidiwilliams/buzz)
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
 - [Meetily](https://github.com/Zackriya-Solutions/meetily)
+- [PodLocal](https://github.com/JinghaoZhao/podlocal) - Open-source local-first Podwise alternative on Apple Silicon with CoreML diarization, MLX Qwen3-ASR, interactive Web Reader, and Obsidian/Notion export.
 - [Vibe](https://github.com/thewh1teagle/vibe)
 - [WhisperX](https://github.com/m-bain/whisperX) - Adds speaker diarization.
 - [YazSes](https://github.com/MSKazemi/yazses)
