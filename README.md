@@ -126,6 +126,7 @@ Curating the best open-source alternatives for famous apps.
   - [Hacker News](#hacker-news)
   - [Instagram](#instagram)
   - [Medium / Substack](#medium--substack)
+  - [Platform Like buttons (Facebook, YouTube, Reddit, Amazon)](#platform-like-buttons-facebook-youtube-reddit-amazon)
   - [WordPress.com / Wix](#wordpresscom--wix)
 - [Business](#business)
   - [HireVue](#hirevue)
@@ -618,6 +619,9 @@ Curating the best open-source alternatives for famous apps.
 ### [Medium](https://medium.com) / [Substack](https://substack.com)
 - [Ghost](https://github.com/TryGhost/Ghost)
 - [WriteFreely](https://github.com/writefreely/writefreely)
+
+### Platform Like buttons (Facebook, YouTube, Reddit, Amazon)
+- [Emojery](https://github.com/khasky/emojery) - Emoji reactions beside the native Like buttons, with counts anyone can recount from a public log.
 
 ### [WordPress.com](https://wordpress.com) / [Wix](https://wix.com)
 - [Ghost](https://github.com/TryGhost/Ghost)
