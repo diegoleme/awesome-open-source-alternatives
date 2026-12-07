@@ -153,6 +153,7 @@ Curating the best open-source alternatives for famous apps.
 - [SillyTavern](https://github.com/SillyTavern/SillyTavern) - Needs a local model or an LLM API.
 
 ### [ChatGPT](https://chatgpt.com) / [Claude](https://claude.ai)
+- [next-vibe](https://github.com/techfreaque/next-vibe) - Open source (MIT + GPL-3.0 for the framework core) TypeScript AI platform powering [unbottled.ai](https://unbottled.ai); self-hosted multi-model chat with mainstream, open and uncensored models where you choose your own filtering level.
 - [Ollama](https://github.com/ollama/ollama) - Run open models locally. Local models are below frontier quality and need a good GPU.
 - [Open WebUI](https://github.com/open-webui/open-webui) - Chat interface for Ollama and OpenAI-compatible APIs.
 
