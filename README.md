@@ -631,6 +631,7 @@ Curating the best open-source alternatives for famous apps.
 ### [Hubspot](https://www.hubspot.com)
 - [Customermates](https://github.com/customermates/customermates)
 - [Erxes](https://github.com/erxes/erxes)
+- [supacrm](https://github.com/alexandre-sarfati/supacrm) - CRM an AI assistant reads and writes over MCP.
 - [Twenty](https://github.com/twentyhq/twenty)
 
 ### [Intercom](https://intercom.com)
