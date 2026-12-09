@@ -161,6 +161,7 @@ Curating the best open-source alternatives for famous apps.
 
 ### [GitHub Copilot](https://github.com/features/copilot) / [Cursor](https://cursor.com)
 - [Continue](https://github.com/continuedev/continue)
+- [ProPR](https://github.com/integry/propr) - Self-hosted alternative to Copilot’s issue-to-PR coding agent; separate Docker containers and Git worktrees isolate parallel jobs.
 - [Tabby](https://github.com/TabbyML/tabby) - Self-hosted; needs a GPU for good performance.
 
 ### [Lovable](https://lovable.dev) / [Bolt](https://bolt.new) / [v0](https://v0.dev)
