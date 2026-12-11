@@ -83,6 +83,7 @@ Curating the best open-source alternatives for famous apps.
   - [Cloudflare Tunnel / ngrok](#cloudflare-tunnel--ngrok)
   - [HashiCorp Vault](#hashicorp-vault)
   - [NextDNS](#nextdns)
+  - [Reflector / AirServer](#reflector--airserver)
   - [Tailscale](#tailscale)
   - [TeamViewer](#teamviewer)
 - [Developer Tools](#developer-tools)
@@ -448,6 +449,9 @@ Curating the best open-source alternatives for famous apps.
 ### [NextDNS](https://nextdns.io)
 - [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome)
 - [Pi-hole](https://github.com/pi-hole/pi-hole)
+
+### [Reflector](https://www.airsquirrels.com/reflector) / [AirServer](https://www.airserver.com)
+- [Ledge](https://github.com/mansory66/ledge) - Interactive 3D iPhone and iPad screen mirroring and mouse/keyboard control widget for Windows.
 
 ### [Tailscale](https://tailscale.com)
 - [Headscale](https://github.com/juanfont/headscale)
