@@ -281,6 +281,7 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Adobe Acrobat](https://www.adobe.com/acrobat.html)
 - [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF)
+- [Offline Pro Tools](https://github.com/aa8601213213/offline-pro-tools) - 100% local, zero-upload browser PDF and file utilities.
 - [PDF Arranger](https://github.com/pdfarranger/pdfarranger)
 - [PdfCraft](https://github.com/storytold/pdfcraft) - Early alpha.
 - [Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF)
