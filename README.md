@@ -270,6 +270,7 @@ Curating the best open-source alternatives for famous apps.
 ### [Opus Clip](https://www.opus.pro)
 - [AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator)
 - [FunClip](https://github.com/modelscope/FunClip)
+- [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) - MCP server that clips long videos into captioned vertical shorts locally.
 - [OpenShorts](https://github.com/mutonby/openshorts)
 
 ### [Runway](https://runwayml.com) / [Kling](https://klingai.com)
@@ -582,6 +583,7 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Buffer](https://buffer.com) / [Hootsuite](https://www.hootsuite.com)
 - [OpenPost](https://github.com/getopenpost/openpost)
+- [X MCP](https://github.com/CancelYourSaas/x-mcp) - MCP server and Chrome extension to draft, schedule, and post on X from your own browser.
 
 ### [Canny](https://canny.io)
 - [Fider](https://github.com/getfider/fider)
