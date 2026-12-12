@@ -162,6 +162,7 @@ Curating the best open-source alternatives for famous apps.
 ### [GitHub Copilot](https://github.com/features/copilot) / [Cursor](https://cursor.com)
 - [Continue](https://github.com/continuedev/continue)
 - [Tabby](https://github.com/TabbyML/tabby) - Self-hosted; needs a GPU for good performance.
+- [Verre](https://github.com/EveningStudy/verre) - Native Rust desktop and web UI for Claude Code, Codex, and 20 ACP coding agent CLIs.
 
 ### [Lovable](https://lovable.dev) / [Bolt](https://bolt.new) / [v0](https://v0.dev)
 - [bolt.diy](https://github.com/stackblitz-labs/bolt.diy)
