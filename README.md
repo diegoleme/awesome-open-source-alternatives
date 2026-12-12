@@ -405,6 +405,7 @@ Curating the best open-source alternatives for famous apps.
 - [Activepieces](https://github.com/activepieces/activepieces)
 - [Huginn](https://github.com/huginn/huginn)
 - [n8n](https://github.com/n8n-io/n8n) - Uses a fair-code license, not an OSI-approved one.
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) - AI agents run approval-gated workflows across connected apps and shared business tables.
 
 ## Communication
 
