@@ -233,6 +233,7 @@ Curating the best open-source alternatives for famous apps.
 - [Penpot](https://github.com/penpot/penpot) - Partial replacement.
 
 ### [Figma](https://figma.com)
+- [Feega](https://github.com/andreabuttarelli/feega) - Edit your running app visually and write the changes to source.
 - [Penpot](https://github.com/penpot/penpot)
 
 ### [Meshy](https://meshy.ai)
