@@ -347,6 +347,7 @@ Curating the best open-source alternatives for famous apps.
 - [ownCloud](https://github.com/owncloud/core)
 - [Seafile](https://github.com/haiwen/seafile)
 - [Syncthing](https://github.com/syncthing/syncthing) - File sync between devices, without a server.
+- [InlineStyle](https://www.inlinestyle.it/) - Open source, ad-free cloud hosted in Europe for files, docs, photos, video, music, email, games and personal websites.
 
 ### [Google Maps Timeline](https://www.google.com/maps/timeline)
 - [Dawarich](https://github.com/Freika/dawarich)
