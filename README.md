@@ -140,6 +140,7 @@ Curating the best open-source alternatives for famous apps.
 - [Personal and Home](#personal-and-home)
   - [Alexa / Google Home](#alexa--google-home)
   - [Flightradar24](#flightradar24)
+  - [InsideTracker](#insidetracker)
   - [MyFitnessPal](#myfitnesspal)
   - [Paprika](#paprika)
   - [Ring](#ring)
@@ -680,6 +681,9 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Flightradar24](https://www.flightradar24.com)
 - [Velocity](https://github.com/AndrewCTF/velocity)
+
+### [InsideTracker](https://www.insidetracker.com/)
+- [Bloodboy](https://github.com/ashugaev/bloodboy-biomarkers-tracker) - Tracks blood test results and charts biomarker trends from existing reports.
 
 ### [MyFitnessPal](https://myfitnesspal.com)
 - [wger](https://github.com/wger-project/wger)
