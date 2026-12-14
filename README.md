@@ -596,6 +596,9 @@ Curating the best open-source alternatives for famous apps.
 ### [Mailchimp](https://mailchimp.com)
 - [Listmonk](https://github.com/knadh/listmonk)
 
+### [PandaDoc](https://www.pandadoc.com) / [Qwilr](https://qwilr.com)
+- [PitchSeal](https://github.com/Bibarud/pitchseal)
+
 ### [SurveyMonkey](https://surveymonkey.com)
 - [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)
 
