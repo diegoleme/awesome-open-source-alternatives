@@ -119,6 +119,7 @@ Curating the best open-source alternatives for famous apps.
   - [Common Room / Pocus](#common-room--pocus)
   - [Linktree](#linktree)
   - [Mailchimp](#mailchimp)
+  - [Screaming Frog](#screaming-frog)
   - [SurveyMonkey](#surveymonkey)
   - [Typeform](#typeform)
 - [Publishing and Social](#publishing-and-social)
@@ -595,6 +596,9 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Mailchimp](https://mailchimp.com)
 - [Listmonk](https://github.com/knadh/listmonk)
+
+### [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/)
+- [open-backlink-kit](https://github.com/Alexanderhe1212/open-backlink-kit) - Zero-dependency 12-point technical SEO & GEO (AI Search) auditor CLI, MCP server, and Chrome extension.
 
 ### [SurveyMonkey](https://surveymonkey.com)
 - [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)
