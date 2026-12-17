@@ -13,6 +13,7 @@ Curating the best open-source alternatives for famous apps.
   - [Lovable / Bolt / v0](#lovable--bolt--v0)
   - [NotebookLM](#notebooklm)
   - [Perplexity](#perplexity)
+  - [Skydive](#skydive)
 - [Audio and Voice](#audio-and-voice)
   - [ElevenLabs](#elevenlabs)
   - [Lalal.ai](#lalalai)
@@ -172,6 +173,9 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Perplexity](https://perplexity.ai)
 - [Vane](https://github.com/ItzCrazyKns/Vane) - Formerly Perplexica. Pair it with [SearXNG](https://github.com/searxng/searxng) for search.
+
+### [Skydive](https://openai.com/index/meet-skydive/)
+- [starfall](https://github.com/isonlycoolie/starfall) - Operates apps on Windows and macOS by voice or text. Uses your own Claude or ChatGPT plan, an API key, or a local model.
 
 ## Audio and Voice
 
