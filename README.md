@@ -175,6 +175,7 @@ Curating the best open-source alternatives for famous apps.
 - [Vane](https://github.com/ItzCrazyKns/Vane) - Formerly Perplexica. Pair it with [SearXNG](https://github.com/searxng/searxng) for search.
 
 ### [Skydive](https://openai.com/index/meet-skydive/)
+- [OpenDive](https://github.com/elreco/opendive) - Control desktop apps by voice or text on Windows, macOS and Linux. Runs locally with Ollama and Whisper or connects to cloud models.
 - [starfall](https://github.com/isonlycoolie/starfall) - Operates apps on Windows and macOS by voice or text. Uses your own Claude or ChatGPT plan, an API key, or a local model.
 
 ## Audio and Voice
