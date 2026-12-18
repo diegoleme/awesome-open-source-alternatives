@@ -93,6 +93,7 @@ Curating the best open-source alternatives for famous apps.
   - [Jira](#jira)
   - [Mailtrap](#mailtrap)
   - [Npm](#npm)
+  - [OpenRouter](#openrouter)
   - [Postman](#postman)
   - [Resend](#resend)
   - [Sentry](#sentry)
@@ -490,6 +491,9 @@ Curating the best open-source alternatives for famous apps.
 ### [Npm](https://www.npmjs.com)
 - [Nexus](https://github.com/sonatype/nexus-public)
 - [Verdaccio](https://github.com/verdaccio/verdaccio)
+
+### [OpenRouter](https://openrouter.ai)
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted AI API gateway and token relay with OpenAI- and Anthropic-compatible APIs, upstream key failover, and prepaid usage billing.
 
 ### [Postman](https://www.postman.com)
 - [Bruno](https://github.com/usebruno/bruno)
