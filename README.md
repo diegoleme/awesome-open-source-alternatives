@@ -155,6 +155,7 @@ Curating the best open-source alternatives for famous apps.
 ### [ChatGPT](https://chatgpt.com) / [Claude](https://claude.ai)
 - [Ollama](https://github.com/ollama/ollama) - Run open models locally. Local models are below frontier quality and need a good GPU.
 - [Open WebUI](https://github.com/open-webui/open-webui) - Chat interface for Ollama and OpenAI-compatible APIs.
+- [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) - Local-first desktop AI agent platform built with Rust and Tauri; runs agents on your own machine with local models or cloud APIs.
 
 ### [Gamma](https://gamma.app)
 - [Presenton](https://github.com/presenton/presenton)
