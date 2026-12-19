@@ -13,6 +13,7 @@ Curating the best open-source alternatives for famous apps.
   - [Lovable / Bolt / v0](#lovable--bolt--v0)
   - [NotebookLM](#notebooklm)
   - [Perplexity](#perplexity)
+  - [Skydive](#skydive)
 - [Audio and Voice](#audio-and-voice)
   - [ElevenLabs](#elevenlabs)
   - [Lalal.ai](#lalalai)
@@ -172,6 +173,9 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Perplexity](https://perplexity.ai)
 - [Vane](https://github.com/ItzCrazyKns/Vane) - Formerly Perplexica. Pair it with [SearXNG](https://github.com/searxng/searxng) for search.
+
+### [Skydive](https://openai.com/index/meet-skydive/)
+- [localdive](https://github.com/EschatiaLabs/localdive) - The #1 fully local, free and open source alternative to OpenAI Skydive. Runs on macOS, Windows and Linux with local models.
 
 ## Audio and Voice
 
