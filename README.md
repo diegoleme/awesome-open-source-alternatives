@@ -189,6 +189,7 @@ Curating the best open-source alternatives for famous apps.
 - [Buzz](https://github.com/chidiwilliams/buzz)
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
 - [Meetily](https://github.com/Zackriya-Solutions/meetily)
+- [NexQ](https://github.com/naxhq/NexQ) - Live transcript of both sides of a call, with no bot joining. Windows, with macOS and Linux in beta.
 - [Vibe](https://github.com/thewh1teagle/vibe)
 - [WhisperX](https://github.com/m-bain/whisperX) - Adds speaker diarization.
 - [YazSes](https://github.com/MSKazemi/yazses)
