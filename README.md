@@ -284,6 +284,7 @@ Curating the best open-source alternatives for famous apps.
 - [PDF Arranger](https://github.com/pdfarranger/pdfarranger)
 - [PdfCraft](https://github.com/storytold/pdfcraft) - Early alpha.
 - [Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF)
+- [PaneTool](https://github.com/jyjyxt/pane-tool) - Browser-based MIT open-source toolkit with PDF merge/split, image/video tools and more, processed locally in the browser. Website: <https://panetool.com>.
 
 ### [DeepL](https://deepl.com)
 - [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate)
