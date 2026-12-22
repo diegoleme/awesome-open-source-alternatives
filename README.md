@@ -178,6 +178,7 @@ Curating the best open-source alternatives for famous apps.
 ### [ElevenLabs](https://elevenlabs.io)
 - [Applio](https://github.com/IAHispano/Applio) - Voice changer. Needs a GPU.
 - [F5-TTS](https://github.com/SWivid/F5-TTS) - Needs a GPU.
+- [FireVoice](https://github.com/fabwaseem/firevoice) - Text to speech, voice cloning and dubbing on your computer. Some optional models are non-commercial.
 - [pyVideoTrans](https://github.com/jianchang512/pyvideotrans) - Video dubbing and translation.
 - [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) - Voice changer. Needs a GPU.
 - [XTTS](https://github.com/idiap/coqui-ai-TTS) - Text to speech and voice cloning. Needs a GPU.
