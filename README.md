@@ -49,6 +49,7 @@ Curating the best open-source alternatives for famous apps.
   - [Quizlet](#quizlet)
 - [Media and Entertainment](#media-and-entertainment)
   - [Audible](#audible)
+  - [Internet Download Manager](#internet-download-manager)
   - [Kindle Unlimited](#kindle-unlimited)
   - [Netflix](#netflix)
   - [Spotify](#spotify)
@@ -313,6 +314,9 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Audible](https://audible.com)
 - [Audiobookshelf](https://github.com/advplyr/audiobookshelf)
+
+### [Internet Download Manager](https://www.internetdownloadmanager.com)
+- [BarqBeam](https://github.com/qendral/barqbeam-releases) - Windows download manager in Rust and Tauri v2 with 1–32 adaptive segments, native YouTube/HLS/DASH muxing (no FFmpeg or yt-dlp), and a browser extension.
 
 ### [Kindle Unlimited](https://www.amazon.com/kindle-dbs/hz/subscribe/ku)
 - [Calibre-Web](https://github.com/janeczku/calibre-web)
