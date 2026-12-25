@@ -275,6 +275,9 @@ Curating the best open-source alternatives for famous apps.
 ### [Runway](https://runwayml.com) / [Kling](https://klingai.com)
 - [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) - Needs a GPU with a lot of VRAM.
 - [LTX-Video](https://github.com/Lightricks/LTX-Video) - Needs a GPU with a lot of VRAM.
+
+### [Screen Studio](https://screen.studio)
+- [Laochen Studio](https://github.com/FlashingChen/laochen-studio) - 7.0 MB MIT open-source native macOS screen recorder and editor with auto-zoom, scrolling-safe local privacy blur, replaceable segments, and AI-assisted editing.
 - [Wan](https://github.com/Wan-Video/Wan2.1) - Needs a GPU with a lot of VRAM.
 
 ## Documents and Writing
