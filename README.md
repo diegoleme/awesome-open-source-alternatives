@@ -422,6 +422,7 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Zoom](https://zoom.com)
 - [Jitsi Meet](https://github.com/jitsi/jitsi-meet)
+- [Open Translate Meet](https://github.com/emreocell/Open-Translate-Meet) - Self-hosted video meetings with a live interpreter.
 
 ## Security and Networking
 
