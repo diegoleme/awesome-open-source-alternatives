@@ -685,6 +685,7 @@ Curating the best open-source alternatives for famous apps.
 - [wger](https://github.com/wger-project/wger)
 
 ### [Paprika](https://www.paprikaapp.com)
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant.
 - [Mealie](https://github.com/mealie-recipes/mealie)
 - [Tandoor](https://github.com/TandoorRecipes/recipes)
 
