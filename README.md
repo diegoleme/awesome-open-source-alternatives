@@ -413,6 +413,7 @@ Curating the best open-source alternatives for famous apps.
 - [Remark42](https://github.com/umputun/remark42)
 
 ### [Slack](https://slack.com)
+- [Alook](https://alook.ai/discord-alternative) - Free, open-source (Apache-2.0) team & community chat workspace where teammates can optionally bring local AI coding agents into shared channels.
 - [Element](https://github.com/element-hq/element-web) - Matrix client, formerly Riot.
 - [Mattermost](https://github.com/mattermost/mattermost)
 - [Mezon](https://github.com/mezonai/mezon)
