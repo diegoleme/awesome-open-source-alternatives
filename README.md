@@ -123,6 +123,7 @@ Curating the best open-source alternatives for famous apps.
   - [Typeform](#typeform)
 - [Publishing and Social](#publishing-and-social)
   - [Facebook](#facebook)
+  - [Ground News](#ground-news)
   - [Hacker News](#hacker-news)
   - [Instagram](#instagram)
   - [Medium / Substack](#medium--substack)
@@ -606,6 +607,9 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Facebook](https://facebook.com)
 - [Mastodon](https://github.com/mastodon/mastodon)
+
+### [Ground News](https://ground.news)
+- [NeutralWire](https://github.com/rninej/NeutralWire) - Free reader that groups one story across left, centre and right outlets, with a public JSON feed.
 
 ### [Hacker News](https://news.ycombinator.com)
 - [Kiwi News](https://github.com/attestate/kiwistand)
