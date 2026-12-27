@@ -598,7 +598,7 @@ Curating the best open-source alternatives for famous apps.
 - [Listmonk](https://github.com/knadh/listmonk)
 
 ### [ManyChat](https://manychat.com)
-- [DM Trigger](https://github.com/arcticloud/dmtrigger) - Optional paid setup
+- [DM Trigger](https://github.com/arcticloud/dmtrigger) - Code word auto-replies, flow builder and inbox for Instagram, Telegram, Messenger and WhatsApp
 
 ### [SurveyMonkey](https://surveymonkey.com)
 - [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)
