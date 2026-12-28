@@ -390,6 +390,7 @@ Curating the best open-source alternatives for famous apps.
 - [Wallabag](https://github.com/wallabag/wallabag)
 
 ### [Todoist](https://todoist.com)
+- [Pin](https://github.com/Sonnik73/Pin) - Offline personal task planner for Android and Windows with recurring tasks, reminders, habit tracking, and Markdown export.
 - [Vikunja](https://github.com/go-vikunja/vikunja)
 
 ### [Trello](https://trello.com)
