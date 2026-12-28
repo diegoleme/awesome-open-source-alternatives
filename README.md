@@ -119,6 +119,7 @@ Curating the best open-source alternatives for famous apps.
   - [Common Room / Pocus](#common-room--pocus)
   - [Linktree](#linktree)
   - [Mailchimp](#mailchimp)
+  - [ManyChat](#manychat)
   - [SurveyMonkey](#surveymonkey)
   - [Typeform](#typeform)
 - [Publishing and Social](#publishing-and-social)
@@ -595,6 +596,9 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Mailchimp](https://mailchimp.com)
 - [Listmonk](https://github.com/knadh/listmonk)
+
+### [ManyChat](https://manychat.com)
+- [DM Trigger](https://github.com/arcticloud/dmtrigger) - Code word auto-replies, flow builder and inbox for Instagram, Telegram, Messenger and WhatsApp
 
 ### [SurveyMonkey](https://surveymonkey.com)
 - [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)
