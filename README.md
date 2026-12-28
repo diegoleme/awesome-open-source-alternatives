@@ -362,6 +362,7 @@ Curating the best open-source alternatives for famous apps.
 ## Notes and Productivity
 
 ### [Asana](https://asana.com)
+- [DooTask](https://github.com/kuaifan/dootask) - Self-hosted team workspace with Kanban, Gantt charts, encrypted team chat, docs, mind maps, and MCP support (AGPL-3.0, [demo](https://demo.dootask.com)).
 - [Leantime](https://github.com/Leantime/leantime)
 - [Orbit](https://github.com/Noveum/orbit)
 
