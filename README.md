@@ -119,6 +119,7 @@ Curating the best open-source alternatives for famous apps.
   - [Common Room / Pocus](#common-room--pocus)
   - [Linktree](#linktree)
   - [Mailchimp](#mailchimp)
+  - [Rewardful / Tolt](#rewardful--tolt)
   - [SurveyMonkey](#surveymonkey)
   - [Typeform](#typeform)
 - [Publishing and Social](#publishing-and-social)
@@ -595,6 +596,9 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Mailchimp](https://mailchimp.com)
 - [Listmonk](https://github.com/knadh/listmonk)
+
+### [Rewardful](https://www.rewardful.com) / [Tolt](https://tolt.com)
+- [BetterRewards](https://github.com/betterrewards/betterrewards)
 
 ### [SurveyMonkey](https://surveymonkey.com)
 - [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)
