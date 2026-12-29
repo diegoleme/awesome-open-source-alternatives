@@ -581,6 +581,7 @@ Curating the best open-source alternatives for famous apps.
 - [YOURLS](https://github.com/YOURLS/YOURLS)
 
 ### [Buffer](https://buffer.com) / [Hootsuite](https://www.hootsuite.com)
+- [open-buffer](https://github.com/Zumpo/open-buffer) - Self-hosted Next.js interface for drafting and scheduling posts. Requires a Zumpo account for delivery (free and paid plans).
 - [OpenPost](https://github.com/getopenpost/openpost)
 
 ### [Canny](https://canny.io)
