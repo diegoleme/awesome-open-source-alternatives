@@ -293,6 +293,7 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Marked](https://marked2app.com)
 - [Glim](https://github.com/glimapp/glim) - macOS Markdown preview with Mermaid diagrams, formulas and basic source editing.
+- [Voltura Markdown](https://github.com/voltura/voltura-markdown) - Markdown preview for Windows with synchronized source scrolling, syntax highlighting and HTML export.
 
 ### [Mathpix](https://mathpix.com)
 - [Marker](https://github.com/datalab-to/marker) - PDF to Markdown, including formulas.
