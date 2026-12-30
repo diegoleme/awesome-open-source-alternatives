@@ -29,6 +29,7 @@ Curating the best open-source alternatives for famous apps.
   - [Figma](#figma)
   - [Meshy](#meshy)
   - [Midjourney / DALL·E](#midjourney--dalle)
+  - [Placeit](#placeit)
   - [Remove.bg](#removebg)
   - [Topaz Photo AI](#topaz-photo-ai)
 - [Video](#video)
@@ -242,6 +243,9 @@ Curating the best open-source alternatives for famous apps.
 ### [Midjourney](https://midjourney.com) / [DALL·E](https://openai.com/dall-e)
 - [ArtCraft](https://github.com/storytold/artcraft) - Hosted generation uses paid credits.
 - [ComfyUI](https://github.com/Comfy-Org/ComfyUI) - Runs Flux, SDXL and other image models. Needs a GPU.
+
+### [Placeit](https://placeit.net)
+- [Mogup](https://github.com/icons8/mogup) - 3D product mockups. Desktop app, still images only.
 
 ### [Remove.bg](https://remove.bg)
 - [rembg](https://github.com/danielgatis/rembg)
