@@ -356,6 +356,8 @@ Curating the best open-source alternatives for famous apps.
 - [LibrePhotos](https://github.com/LibrePhotos/librephotos) - Successor of Ownphotos.
 - [PhotoPrism](https://github.com/photoprism/photoprism)
 
+### [Internet Download Manager (IDM)](https://www.internetdownloadmanager.com)
+- [MossDL](https://github.com/alecvs3/MossDL) - Free, open-source (GPL-3.0) cross-platform download manager with a Rust engine (4.17× faster than IDM in local 1 GiB benchmarks), 95+ native file-host plugins, bundled yt-dlp/gallery-dl (3,194+ media sites), pure-Rust RAR/7z/ZIP extraction, ad-blocking, and per-download WireGuard/proxy routing.
 ### [WeTransfer](https://wetransfer.com)
 - [FileShot](https://github.com/FileShot/FileShotZKE)
 
