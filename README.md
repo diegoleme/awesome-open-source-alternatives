@@ -462,6 +462,7 @@ Curating the best open-source alternatives for famous apps.
 ### [Datadog](https://datadoghq.com) / [New Relic](https://newrelic.com)
 - [Grafana](https://github.com/grafana/grafana) - Pair it with [Prometheus](https://github.com/prometheus/prometheus).
 - [SigNoz](https://github.com/SigNoz/signoz)
+- [Mothlight](https://github.com/k1yr5/mothlight) - Lightweight single-file, zero-dependency Node.js server inspection UI for live logs, listening ports, processes, resource usage, and SQLite files.
 
 ### [Docker Hub](https://hub.docker.com)
 - [Harbor](https://github.com/goharbor/harbor)
