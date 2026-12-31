@@ -14,6 +14,7 @@ Curating the best open-source alternatives for famous apps.
   - [NotebookLM](#notebooklm)
   - [Perplexity](#perplexity)
 - [Audio and Voice](#audio-and-voice)
+  - [AudioRelay](#audiorelay)
   - [ElevenLabs](#elevenlabs)
   - [Lalal.ai](#lalalai)
   - [Otter.ai](#otterai)
@@ -174,6 +175,9 @@ Curating the best open-source alternatives for famous apps.
 - [Vane](https://github.com/ItzCrazyKns/Vane) - Formerly Perplexica. Pair it with [SearXNG](https://github.com/searxng/searxng) for search.
 
 ## Audio and Voice
+
+### [AudioRelay](https://audiorelay.net)
+- [MicDrop](https://github.com/maskarauder/MicDrop) - Two-way audio over local Wi-Fi between a PC and Android phones or iPhones. Store apps are optional paid builds; microphone return needs a virtual audio cable.
 
 ### [ElevenLabs](https://elevenlabs.io)
 - [Applio](https://github.com/IAHispano/Applio) - Voice changer. Needs a GPU.
