@@ -128,6 +128,7 @@ Curating the best open-source alternatives for famous apps.
   - [Medium / Substack](#medium--substack)
   - [WordPress.com / Wix](#wordpresscom--wix)
 - [Business](#business)
+  - [CheckTouch](#checktouch)
   - [HireVue](#hirevue)
   - [Hubspot](#hubspot)
   - [Intercom](#intercom)
@@ -624,6 +625,9 @@ Curating the best open-source alternatives for famous apps.
 - [WordPress](https://github.com/WordPress/WordPress)
 
 ## Business
+
+### [CheckTouch](https://www.checktouch.de)
+- [OpenHACCP](https://github.com/krautdawg/openhaccp) - HACCP records for small food businesses, with offline entry and a PDF for inspectors. Not a general checklist builder.
 
 ### [HireVue](https://www.hirevue.com)
 - [Aural](https://github.com/1146345502/aural-oss) - AI interview platform for voice, chat and video interviews.
