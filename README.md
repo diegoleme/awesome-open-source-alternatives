@@ -171,6 +171,7 @@ Curating the best open-source alternatives for famous apps.
 - [Open Notebook](https://github.com/lfnovo/open-notebook)
 
 ### [Perplexity](https://perplexity.ai)
+- [laertes-search](https://github.com/LaertesAI/laertes-search) - Local Rust MCP search server for AI agents querying 15 paper, code, and docs sources with no login or API key (optional [SearXNG](https://github.com/searxng/searxng) fallback).
 - [Vane](https://github.com/ItzCrazyKns/Vane) - Formerly Perplexica. Pair it with [SearXNG](https://github.com/searxng/searxng) for search.
 
 ## Audio and Voice
