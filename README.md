@@ -574,6 +574,7 @@ Curating the best open-source alternatives for famous apps.
 
 ### [Apollo.io](https://www.apollo.io) / [Outreach](https://www.outreach.io)
 - [OpenLeads](https://github.com/Samyrrrrrr990/openleads)
+- [Splee](https://github.com/Iweisc/splee)
 - [Warmbly](https://github.com/warmbly/warmbly)
 
 ### [Bitly](https://bitly.com)
