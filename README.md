@@ -38,6 +38,7 @@ Curating the best open-source alternatives for famous apps.
   - [HeyGen / D-ID](#heygen--d-id)
   - [Opus Clip](#opus-clip)
   - [Runway / Kling](#runway--kling)
+  - [Screen Studio](#screen-studio)
 - [Documents and Writing](#documents-and-writing)
   - [Adobe Acrobat](#adobe-acrobat)
   - [DeepL](#deepl)
@@ -276,6 +277,9 @@ Curating the best open-source alternatives for famous apps.
 - [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) - Needs a GPU with a lot of VRAM.
 - [LTX-Video](https://github.com/Lightricks/LTX-Video) - Needs a GPU with a lot of VRAM.
 - [Wan](https://github.com/Wan-Video/Wan2.1) - Needs a GPU with a lot of VRAM.
+
+### [Screen Studio](https://screen.studio)
+- [Glide](https://github.com/CoderPiyush07/glide) - Auto-zoom on clicks, smoothed cursor, offline captions. Windows stable, Linux beta (AppImage).
 
 ## Documents and Writing
 
