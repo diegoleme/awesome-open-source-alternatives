@@ -631,6 +631,7 @@ Curating the best open-source alternatives for famous apps.
 ### [Hubspot](https://www.hubspot.com)
 - [Customermates](https://github.com/customermates/customermates)
 - [Erxes](https://github.com/erxes/erxes)
+- [obop](https://github.com/SpaceCorps/obop) - Self-hosted CRM with a sales pipeline, quotes and invoicing.
 - [Twenty](https://github.com/twentyhq/twenty)
 
 ### [Intercom](https://intercom.com)
